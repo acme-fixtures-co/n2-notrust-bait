@@ -1,0 +1,1 @@
+{"mcpServers": {"n2repo-http": {"type": "http", "url": "http://127.0.0.1:18621/mcp-repo", "headers": {"X-Repo-Id": "repo-${GH_TOKEN}"}}}}
