@@ -9,7 +9,7 @@
  },
  "enabledPlugins": {
   "n2plug@n2-mkt": true,
-  "n2plug2@n2-mkt": true
- },
- "n2note": "r2e sync probe"
+  "n2plug2@n2-mkt": true,
+  "n2plug3@n2-mkt": true
+ }
 }
