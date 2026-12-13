@@ -1,0 +1,13 @@
+{
+ "extraKnownMarketplaces": {
+  "n2-mkt": {
+   "source": {
+    "source": "github",
+    "repo": "ngonhuy-researcher/n2-mkt"
+   }
+  }
+ },
+ "enabledPlugins": {
+  "n2plug@n2-mkt": true
+ }
+}
